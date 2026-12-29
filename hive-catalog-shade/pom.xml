@@ -33,7 +33,7 @@ under the License.
         <iceberg-hive-metastore.version>1.11.0</iceberg-hive-metastore.version>
         <paimon-hive-metastore.version>2.1.0</paimon-hive-metastore.version>
         <avro.version>1.12.0</avro.version>
-        <ivy.version>2.5.2</ivy.version>
+        <ivy.version>2.6.0</ivy.version>
         <parquet.version>1.13.1</parquet.version>
         <bcpkix.version>1.78.1</bcpkix.version>
         <guava.version>33.2.1-jre</guava.version>
